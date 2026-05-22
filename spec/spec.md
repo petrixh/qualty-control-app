@@ -1,0 +1,1 @@
+A quality control system for manufacturing operations covering inspection checklists, defect logging, batch traceability, supplier non-conformance reports, and corrective action workflows. Include statistical process control charts and certificate-of-analysis generation.
